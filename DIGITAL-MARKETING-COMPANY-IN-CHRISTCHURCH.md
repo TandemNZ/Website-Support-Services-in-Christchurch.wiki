@@ -1,7 +1,7 @@
 Accelerating Brands With Digitally-led Marketing Strategy
 [Tandem NZ](https://tandemnz.co.nz/) provides a full-service Digital Marketing solution in Christchurch. We are experts in providing innovative web marketing solutions in Christchurch and across New Zealand. As a leader in SEO, Social Media Management, SEM management, and PPC management, we pride ourselves on driving traffic, converting visitors to potential leads, and measuring the effectiveness of campaigns to ultimately deliver tangible results for our clients.
 
-[SEO IN CHRISTCHURCH](https://tandemnz.co.nz/services/digital-marketing/search-engine-optimisation/)Search engine optimization (SEO) is a critical component of online marketing and a solid SEO strategy combines technical optimization, content optimization, and authority optimization. At Tandem NZ we have practitioners in each of these. We ensure that your website ranks well in the search engine result page and drives traffic to your website.
+[SEO IN CHRISTCHURCH](https://tandemnz.co.nz/services/digital-marketing/search-engine-optimisation/) Search engine optimization (SEO) is a critical component of online marketing and a solid SEO strategy combines technical optimization, content optimization, and authority optimization. At Tandem NZ we have practitioners in each of these. We ensure that your website ranks well in the search engine result page and drives traffic to your website.
 
 SEM IN CHRISTCHURCH
 The correct “Search Engine Marketing (SEM)” services can catapult your business revenue to the next level. Tandem Nz provides you with the search engine marketing solutions that can improve your company’s visibility online by boosting search engine rankings, establishing authority in your niche, and improving the brand awareness.
