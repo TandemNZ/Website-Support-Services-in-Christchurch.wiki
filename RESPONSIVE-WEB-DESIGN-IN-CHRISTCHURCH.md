@@ -1,0 +1,8 @@
+Design based on your need
+With time, users have moved from a desktop or laptop to a wide variety of devices for accessing websites, like phones, tablets, phablets, gaming consoles, smart TVs and now wearables as well. So now there exists a multitude of screen sizes that could be used to display web content, and since these screen sizes are ever changing, your site has to be nimble enough to adapt itself to any or at least all major screen sizes and resolutions, delivering content to users without breaking a sweat.
+
+How Responsive Web Design Works?
+Christchurch Responsive websites are created by using fluid grids where all page elements are sized by proportion, not by pixels. So if you have three columns, you wouldn’t say exactly how wide each should be, but rather how wide they should be in relation to the other columns, like for instance– column 1 should take up 50% of the page, column 2 should take up 30%, and column 3 should take up 20%. Media such as images are also resized accordingly and this way an image can also stay within its column or relative design element.
+
+Creative and Innovative Support
+At [Tandem NZ](https://tandemnz.co.nz/) we provide you with the best responsive web design services in Christchurch. In our responsive web design services, we not only incorporate responsive design in your new website design project but If you have an existing website and need to update it with responsive design, we can modify your current website design to make it responsive.
